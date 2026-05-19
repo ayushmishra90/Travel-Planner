@@ -1,0 +1,199 @@
+{
+  "info": {
+    "name": "Itinerary Builder API",
+    "description": "Complete collection for testing the Itinerary Builder API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    },
+    {
+      "key": "itinerary_id",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["health"]
+        },
+        "description": "Check if the API is running"
+      }
+    },
+    {
+      "name": "Create Itinerary",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "if (pm.response.code === 201) {",
+              "    var jsonData = pm.response.json();",
+              "    pm.collectionVariables.set('itinerary_id', jsonData.id);",
+              "    pm.test('Itinerary created successfully', function () {",
+              "        pm.expect(jsonData.id).to.not.be.empty;",
+              "    });",
+              "}"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": \"user123\",\n  \"title\": \"Magical Bali Adventure\",\n  \"destination\": \"Bali, Indonesia\",\n  \"start_date\": \"2025-11-15\",\n  \"end_date\": \"2025-11-22\",\n  \"total_days\": 7,\n  \"days\": [\n    {\n      \"day_number\": 1,\n      \"date\": \"2025-11-15\",\n      \"title\": \"Arrival in Bali\",\n      \"description\": \"Welcome to the Island of Gods!\",\n      \"activities\": {\n        \"morning\": [],\n        \"afternoon\": [\n          {\n            \"name\": \"Airport Arrival\",\n            \"description\": \"Arrive at Ngurah Rai International Airport\",\n            \"location\": \"Ngurah Rai International Airport\",\n            \"duration\": \"30 mins\",\n            \"notes\": \"Immigration and customs clearance\"\n          }\n        ],\n        \"evening\": []\n      }\n    }\n  ],\n  \"hotels\": [\n    {\n      \"name\": \"Seminyak Beach Resort & Spa\",\n      \"city\": \"Seminyak\",\n      \"check_in\": \"2025-11-15\",\n      \"check_out\": \"2025-11-22\",\n      \"nights\": 7,\n      \"room_type\": \"Deluxe Ocean View Room\",\n      \"address\": \"Jl. Kayu Aya, Seminyak Beach\",\n      \"contact_info\": \"+62 361 730730\"
+    }
+  ],
+  \"flights\": [
+    {
+      \"flight_number\": \"GA830\",
+      \"airline\": \"Garuda Indonesia\",
+      \"departure_city\": \"Mumbai (BOM)\",
+      \"arrival_city\": \"Denpasar (DPS)\",
+      \"departure_time\": \"2025-11-15 08:30\",
+      \"arrival_time\": \"2025-11-15 17:45\",
+      \"terminal\": \"Terminal 2\",
+      \"gate\": \"TBA\"
+    }
+  ],
+  \"transfers\": [
+    {
+      \"date\": \"2025-11-15\",
+      \"pickup_location\": \"Airport\",
+      \"drop_location\": \"Hotel\",
+      \"mode\": \"Private Car\",
+      \"time\": \"18:00\",
+      \"duration\": \"45 mins\",
+      \"notes\": \"Driver will hold name sign\"
+    }
+  ],
+  \"payment_plan\": {
+    \"total_amount\": 2850.00,
+    \"currency\": \"USD\",
+    \"installments\": [
+      {
+        \"amount\": 950.00,
+        \"due_date\": \"2025-09-15\",
+        \"description\": \"First installment\",
+        \"status\": \"Paid\"
+      }
+    ]
+  },
+  \"inclusions\": [
+    \"7 nights accommodation\",
+    \"Daily breakfast\",
+    \"Airport transfers\"
+  ],
+  \"exclusions\": [
+    \"Personal expenses\",
+    \"Tips and gratuities\"
+  ]
+}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/itineraries",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "itineraries"]
+        }
+      }
+    },
+    {
+      "name": "Get All Itineraries",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/itineraries",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "itineraries"]
+        }
+      }
+    },
+    {
+      "name": "Get Itinerary by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/itineraries/{{itinerary_id}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "itineraries", "{{itinerary_id}}"]
+        }
+      }
+    },
+    {
+      "name": "Get User Itineraries",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/users/user123/itineraries",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "users", "user123", "itineraries"]
+        }
+      }
+    },
+    {
+      "name": "Update Itinerary",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": \"user123\",\n  \"title\": \"Updated Bali Adventure\",\n  \"destination\": \"Bali, Indonesia\",\n  \"start_date\": \"2025-11-15\",\n  \"end_date\": \"2025-11-22\",\n  \"total_days\": 7,\n  \"days\": [\n    {\n      \"day_number\": 1,\n      \"date\": \"2025-11-15\",\n      \"title\": \"Arrival in Bali - Updated\",\n      \"description\": \"Updated description\",\n      \"activities\": {\n        \"morning\": [],\n        \"afternoon\": [],\n        \"evening\": []\n      }\n    }\n  ],\n  \"hotels\": [\n    {\n      \"name\": \"Seminyak Beach Resort\",\n      \"city\": \"Seminyak\",\n      \"check_in\": \"2025-11-15\",\n      \"check_out\": \"2025-11-22\",\n      \"nights\": 7,\n      \"room_type\": \"Suite\",\n      \"address\": \"Seminyak Beach\",\n      \"contact_info\": \"+62 361 730730\"\n    }\n  ],\n  \"flights\": [],\n  \"transfers\": [],\n  \"payment_plan\": {\n    \"total_amount\": 3000.00,\n    \"currency\": \"USD\",\n    \"installments\": []\n  },\n  \"inclusions\": [\"Accommodation\"],\n  \"exclusions\": [\"Flights\"]\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/itineraries/{{itinerary_id}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "itineraries", "{{itinerary_id}}"]
+        }
+      }
+    },
+    {
+      "name": "Generate PDF",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/itineraries/{{itinerary_id}}/pdf",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "itineraries", "{{itinerary_id}}", "pdf"]
+        }
+      }
+    },
+    {
+      "name": "Delete Itinerary",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/itineraries/{{itinerary_id}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "itineraries", "{{itinerary_id}}"]
+        }
+      }
+    }
+  ]
+}

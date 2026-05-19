@@ -1,0 +1,423 @@
+{
+  "user_id": "user123",
+  "title": "Magical Bali Adventure",
+  "destination": "Bali, Indonesia",
+  "start_date": "2025-11-15",
+  "end_date": "2025-11-22",
+  "total_days": 7,
+  "days": [
+    {
+      "day_number": 1,
+      "date": "2025-11-15",
+      "title": "Arrival in Bali",
+      "description": "Welcome to the Island of Gods! Your adventure begins with a warm Balinese welcome.",
+      "activities": {
+        "morning": [],
+        "afternoon": [
+          {
+            "name": "Airport Arrival",
+            "description": "Arrive at Ngurah Rai International Airport",
+            "location": "Ngurah Rai International Airport",
+            "duration": "30 mins",
+            "notes": "Immigration and customs clearance"
+          },
+          {
+            "name": "Hotel Check-in",
+            "description": "Transfer to hotel and check-in to your ocean-view room",
+            "location": "Seminyak Beach Resort",
+            "duration": "1 hour",
+            "notes": "Welcome drink included"
+          }
+        ],
+        "evening": [
+          {
+            "name": "Sunset Beach Walk",
+            "description": "Leisurely walk along Seminyak Beach to watch the sunset",
+            "location": "Seminyak Beach",
+            "duration": "2 hours",
+            "notes": "Optional: Try local street food"
+          }
+        ]
+      }
+    },
+    {
+      "day_number": 2,
+      "date": "2025-11-16",
+      "title": "Ubud Cultural Exploration",
+      "description": "Discover the cultural heart of Bali with temples, rice terraces, and traditional arts.",
+      "activities": {
+        "morning": [
+          {
+            "name": "Tegalalang Rice Terraces",
+            "description": "Visit the iconic stepped rice paddies with stunning views",
+            "location": "Tegalalang, Ubud",
+            "duration": "2 hours",
+            "notes": "Great photo opportunities"
+          },
+          {
+            "name": "Coffee Plantation Tour",
+            "description": "Learn about Balinese coffee production and taste various coffees",
+            "location": "Local Coffee Plantation",
+            "duration": "1 hour",
+            "notes": "Try the famous Luwak coffee"
+          }
+        ],
+        "afternoon": [
+          {
+            "name": "Tirta Empul Temple",
+            "description": "Sacred water temple with holy spring water purification rituals",
+            "location": "Tampaksiring",
+            "duration": "1.5 hours",
+            "notes": "Dress modestly, sarong required"
+          },
+          {
+            "name": "Lunch at Terrace Restaurant",
+            "description": "Traditional Balinese cuisine with rice field views",
+            "location": "Ubud Center",
+            "duration": "1 hour",
+            "notes": "Vegetarian options available"
+          }
+        ],
+        "evening": [
+          {
+            "name": "Ubud Art Market Shopping",
+            "description": "Browse local handicrafts, textiles, and souvenirs",
+            "location": "Ubud Art Market",
+            "duration": "1.5 hours",
+            "notes": "Bargaining is expected"
+          },
+          {
+            "name": "Traditional Dance Performance",
+            "description": "Watch authentic Balinese Legong dance",
+            "location": "Ubud Palace",
+            "duration": "1.5 hours",
+            "notes": "Show starts at 7:30 PM"
+          }
+        ]
+      }
+    },
+    {
+      "day_number": 3,
+      "date": "2025-11-17",
+      "title": "Beach Day and Water Sports",
+      "description": "Enjoy the beautiful beaches and exciting water activities.",
+      "activities": {
+        "morning": [
+          {
+            "name": "Snorkeling at Blue Lagoon",
+            "description": "Explore vibrant coral reefs and tropical fish",
+            "location": "Padang Bai",
+            "duration": "3 hours",
+            "notes": "Equipment provided, suitable for beginners"
+          }
+        ],
+        "afternoon": [
+          {
+            "name": "Beach Club Relaxation",
+            "description": "Unwind at an exclusive beach club with infinity pool",
+            "location": "Finns Beach Club, Canggu",
+            "duration": "3 hours",
+            "notes": "Lunch and drinks available"
+          }
+        ],
+        "evening": [
+          {
+            "name": "Jimbaran Seafood Dinner",
+            "description": "Fresh seafood BBQ dinner on the beach",
+            "location": "Jimbaran Bay",
+            "duration": "2 hours",
+            "notes": "Romantic beachfront setting"
+          }
+        ]
+      }
+    },
+    {
+      "day_number": 4,
+      "date": "2025-11-18",
+      "title": "Mount Batur Sunrise Trek",
+      "description": "Early morning adventure to witness spectacular sunrise from an active volcano.",
+      "activities": {
+        "morning": [
+          {
+            "name": "Mount Batur Sunrise Trek",
+            "description": "Guided trek to summit for breathtaking sunrise views",
+            "location": "Mount Batur, Kintamani",
+            "duration": "5 hours",
+            "notes": "Pick-up at 3:00 AM, bring warm clothes"
+          },
+          {
+            "name": "Breakfast at Summit",
+            "description": "Enjoy breakfast cooked using volcanic steam",
+            "location": "Mount Batur Summit",
+            "duration": "30 mins",
+            "notes": "Coffee, tea, and eggs provided"
+          }
+        ],
+        "afternoon": [
+          {
+            "name": "Hot Springs Relaxation",
+            "description": "Soak in natural hot springs with mountain views",
+            "location": "Toya Devasya Hot Springs",
+            "duration": "2 hours",
+            "notes": "Bring swimwear and towel"
+          },
+          {
+            "name": "Return and Rest",
+            "description": "Return to hotel and rest after early morning trek",
+            "location": "Hotel",
+            "duration": "3 hours",
+            "notes": "Free time to relax"
+          }
+        ],
+        "evening": [
+          {
+            "name": "Spa Treatment",
+            "description": "Traditional Balinese massage and spa therapy",
+            "location": "Hotel Spa",
+            "duration": "1.5 hours",
+            "notes": "Book in advance"
+          }
+        ]
+      }
+    },
+    {
+      "day_number": 5,
+      "date": "2025-11-19",
+      "title": "North Bali Discovery",
+      "description": "Explore the serene north coast with waterfalls and temples.",
+      "activities": {
+        "morning": [
+          {
+            "name": "Sekumpul Waterfall Trek",
+            "description": "Hike to one of Bali's most beautiful waterfalls",
+            "location": "Sekumpul Village",
+            "duration": "3 hours",
+            "notes": "Moderate difficulty, wear comfortable shoes"
+          }
+        ],
+        "afternoon": [
+          {
+            "name": "Ulun Danu Beratan Temple",
+            "description": "Iconic water temple on Lake Beratan",
+            "location": "Bedugul",
+            "duration": "1.5 hours",
+            "notes": "Perfect for photography"
+          },
+          {
+            "name": "Handara Gate",
+            "description": "Visit the famous Instagram-worthy Balinese gate",
+            "location": "Bedugul",
+            "duration": "30 mins",
+            "notes": "Small entrance fee"
+          }
+        ],
+        "evening": [
+          {
+            "name": "Lovina Beach Sunset",
+            "description": "Relaxing evening at the black sand beach",
+            "location": "Lovina Beach",
+            "duration": "2 hours",
+            "notes": "Calm and peaceful atmosphere"
+          }
+        ]
+      }
+    },
+    {
+      "day_number": 6,
+      "date": "2025-11-20",
+      "title": "Temple Tour and Tanah Lot",
+      "description": "Visit Bali's most sacred temples and iconic sea temple.",
+      "activities": {
+        "morning": [
+          {
+            "name": "Taman Ayun Temple",
+            "description": "Royal temple complex with beautiful gardens",
+            "location": "Mengwi",
+            "duration": "1 hour",
+            "notes": "UNESCO World Heritage Site"
+          },
+          {
+            "name": "Alas Kedaton Monkey Forest",
+            "description": "Sacred forest temple inhabited by friendly monkeys",
+            "location": "Tabanan",
+            "duration": "1 hour",
+            "notes": "Don't carry loose items"
+          }
+        ],
+        "afternoon": [
+          {
+            "name": "Jatiluwih Rice Terraces",
+            "description": "Expansive UNESCO-listed rice terraces",
+            "location": "Tabanan",
+            "duration": "2 hours",
+            "notes": "Bring camera for stunning views"
+          },
+          {
+            "name": "Lunch with Rice Field View",
+            "description": "Traditional meal overlooking terraced fields",
+            "location": "Jatiluwih",
+            "duration": "1 hour",
+            "notes": "Farm-to-table cuisine"
+          }
+        ],
+        "evening": [
+          {
+            "name": "Tanah Lot Temple Sunset",
+            "description": "Iconic sea temple silhouetted against sunset",
+            "location": "Tanah Lot",
+            "duration": "2 hours",
+            "notes": "Arrive before 5:30 PM for best spot"
+          }
+        ]
+      }
+    },
+    {
+      "day_number": 7,
+      "date": "2025-11-22",
+      "title": "Departure Day",
+      "description": "Last day in paradise with final shopping and departure.",
+      "activities": {
+        "morning": [
+          {
+            "name": "Hotel Breakfast",
+            "description": "Leisurely final breakfast at the hotel",
+            "location": "Hotel Restaurant",
+            "duration": "1 hour",
+            "notes": "Buffet breakfast included"
+          },
+          {
+            "name": "Last Minute Shopping",
+            "description": "Pick up final souvenirs and gifts",
+            "location": "Seminyak Square",
+            "duration": "2 hours",
+            "notes": "Duty-free shopping available"
+          }
+        ],
+        "afternoon": [
+          {
+            "name": "Hotel Check-out",
+            "description": "Check out and prepare for departure",
+            "location": "Hotel",
+            "duration": "30 mins",
+            "notes": "Late check-out available on request"
+          },
+          {
+            "name": "Airport Transfer",
+            "description": "Private transfer to airport",
+            "location": "Ngurah Rai International Airport",
+            "duration": "1 hour",
+            "notes": "Depart 3 hours before flight"
+          }
+        ],
+        "evening": []
+      }
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Seminyak Beach Resort & Spa",
+      "city": "Seminyak",
+      "check_in": "2025-11-15",
+      "check_out": "2025-11-22",
+      "nights": 7,
+      "room_type": "Deluxe Ocean View Room",
+      "address": "Jl. Kayu Aya, Seminyak Beach, Kuta, Bali 80361",
+      "contact_info": "+62 361 730730"
+    }
+  ],
+  "flights": [
+    {
+      "flight_number": "GA830",
+      "airline": "Garuda Indonesia",
+      "departure_city": "Mumbai (BOM)",
+      "arrival_city": "Denpasar (DPS)",
+      "departure_time": "2025-11-15 08:30",
+      "arrival_time": "2025-11-15 17:45",
+      "terminal": "Terminal 2",
+      "gate": "To be announced"
+    },
+    {
+      "flight_number": "GA831",
+      "airline": "Garuda Indonesia",
+      "departure_city": "Denpasar (DPS)",
+      "arrival_city": "Mumbai (BOM)",
+      "departure_time": "2025-11-22 18:30",
+      "arrival_time": "2025-11-22 23:45",
+      "terminal": "International Terminal",
+      "gate": "To be announced"
+    }
+  ],
+  "transfers": [
+    {
+      "date": "2025-11-15",
+      "pickup_location": "Ngurah Rai International Airport",
+      "drop_location": "Seminyak Beach Resort & Spa",
+      "mode": "Private Car",
+      "time": "18:00",
+      "duration": "45 mins",
+      "notes": "Driver will hold name sign at arrivals"
+    },
+    {
+      "date": "2025-11-22",
+      "pickup_location": "Seminyak Beach Resort & Spa",
+      "drop_location": "Ngurah Rai International Airport",
+      "mode": "Private Car",
+      "time": "15:30",
+      "duration": "45 mins",
+      "notes": "Flight departure at 18:30"
+    }
+  ],
+  "payment_plan": {
+    "total_amount": 2850.00,
+    "currency": "USD",
+    "installments": [
+      {
+        "amount": 950.00,
+        "due_date": "2025-09-15",
+        "description": "First installment - Booking confirmation",
+        "status": "Paid"
+      },
+      {
+        "amount": 950.00,
+        "due_date": "2025-10-15",
+        "description": "Second installment",
+        "status": "Pending"
+      },
+      {
+        "amount": 950.00,
+        "due_date": "2025-11-05",
+        "description": "Final installment - 10 days before departure",
+        "status": "Pending"
+      }
+    ]
+  },
+  "inclusions": [
+    "7 nights accommodation in Deluxe Ocean View Room",
+    "Daily buffet breakfast",
+    "Round-trip international flights (Mumbai - Bali - Mumbai)",
+    "Airport transfers in private car",
+    "All guided tours and activities as per itinerary",
+    "Professional English-speaking tour guides",
+    "All entrance fees to temples and attractions",
+    "Mount Batur sunrise trek with breakfast",
+    "Snorkeling equipment and boat",
+    "Traditional Balinese dance show ticket",
+    "1 spa treatment session",
+    "24/7 travel assistance and support",
+    "Travel insurance coverage",
+    "All applicable taxes"
+  ],
+  "exclusions": [
+    "Personal expenses (laundry, telephone, minibar)",
+    "Meals not mentioned in the itinerary",
+    "Additional water sports or adventure activities",
+    "Tips and gratuities for guides and drivers",
+    "Visa fees (Visa on Arrival - $35 USD)",
+    "Travel insurance upgrade options",
+    "Early check-in or late check-out charges",
+    "Room service charges",
+    "Spa treatments beyond the included session",
+    "Shopping purchases",
+    "Any services not explicitly mentioned in inclusions"
+  ]
+}
